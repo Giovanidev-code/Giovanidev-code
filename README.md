@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Olá, eu sou Giovani Gonçalves 👋</h1>
-  <p><strong>Desenvolvimento Front-end · React · Next.js · TypeScript</strong></p>
+  <p><strong>Estudos e projetos de desenvolvimento de software</strong></p>
   <p>📍 Ribeirão Preto, São Paulo, Brasil</p>
 </div>
 
@@ -8,12 +8,11 @@
 
 ### 👨‍💻 Sobre mim
 
-- Estou direcionando minha carreira para tecnologia, com foco em desenvolvimento front-end.
-- Estudo e pratico React, Next.js, React Native e TypeScript; também já explorei JavaScript, consumo de APIs e navegação em aplicações.
-- Minha trajetória profissional inclui atuação na COOPANESTRP e experiências em controle de acesso e logística, com atividades ligadas a frota, carga e descarga e conferência de notas fiscais.
-- Busco uma oportunidade em desenvolvimento para aplicar meus conhecimentos, colaborar com uma equipe e continuar evoluindo.
+- Uso este espaço para compartilhar o que venho aprendendo e criando em desenvolvimento de software.
+- Tenho explorado aplicações web e mobile com React, Next.js, React Native, TypeScript e JavaScript.
+- Nos meus estudos e projetos, também tenho interesse por interfaces e experiência de uso.
 
-### 🧰 Tecnologias em estudo e prática
+### 🧰 Tecnologias que venho explorando
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -25,4 +24,4 @@
 
 ---
 
-<p align="center"><sub>Perfil em atualização contínua — novos projetos e aprendizados serão apresentados conforme estiverem prontos para divulgação.</sub></p>
+<p align="center"><sub>Este perfil acompanha minha evolução: estudos, experimentos e projetos pessoais.</sub></p>
